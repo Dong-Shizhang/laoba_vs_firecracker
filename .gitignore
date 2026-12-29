@@ -1,0 +1,15 @@
+# 构建产物
+*.exe
+*.o
+*.a
+*.obj
+dist/
+build/
+
+# 运行期生成
+settings.cfg
+
+# 编辑器
+.vscode/
+.idea/
+*.swp
